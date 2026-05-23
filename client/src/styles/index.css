@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Spectral:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #ece7dd;
+  --surface: #f7f3ea;
+  --soft: #efeadf;
+  --ink: #24362f;
+  --muted: #5c6b64;
+  --line: #d6d0c4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Public Sans", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 12%, rgba(84, 123, 106, 0.2), transparent 40%),
+    radial-gradient(circle at 88% 10%, rgba(150, 128, 103, 0.16), transparent 43%),
+    var(--bg);
+}
+
+.font-heading {
+  font-family: "Spectral", serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Spectral", serif;
+}

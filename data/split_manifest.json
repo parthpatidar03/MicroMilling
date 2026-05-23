@@ -1,0 +1,34 @@
+{
+    "train": [
+        "T2/S5.jpg",
+        "T1/S15.jpg",
+        "T2/S0.jpg",
+        "T3/S99.jpg",
+        "T2/S33.jpg",
+        "T2/S48.jpg",
+        "T3/S132.jpg",
+        "T2/S76.jpg",
+        "T2/s1947.jpg",
+        "T1/S5.jpg",
+        "T2/s1353.jpg",
+        "T2/s1485.jpg",
+        "T3/S53.jpg",
+        "T2/S132.jpg",
+        "T2/S1188.jpg",
+        "T1/S10.jpg",
+        "T2/s1320.jpg",
+        "T1/S0.jpg",
+        "T2/S20.jpg",
+        "T2/S10.jpg",
+        "T2/S114.jpg"
+    ],
+    "test": [
+        "T2/S96.jpg",
+        "T2/S15.jpg",
+        "T3/S0.jpg",
+        "T3/S81.jpg",
+        "T3/S5.jpg",
+        "T2/S759.jpg",
+        "T2/S43.jpg"
+    ]
+}
